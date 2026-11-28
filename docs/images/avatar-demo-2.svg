@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">Avatar demo 2</title>
+  <rect width="320" height="320" rx="24" fill="#e8f7ef"/>
+  <circle cx="160" cy="122" r="58" fill="#d9a77d"/>
+  <path d="M99 117c0-45 24-70 61-70 39 0 62 26 62 70-12-9-23-23-29-39-22 20-52 32-94 39z" fill="#283747"/>
+  <path d="M62 320c7-79 43-122 98-122s91 43 98 122z" fill="#438a70"/>
+  <path d="M137 177h46l-23 42z" fill="#f6f7f8"/>
+</svg>

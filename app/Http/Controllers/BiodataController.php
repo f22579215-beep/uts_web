@@ -3,11 +3,11 @@
 namespace App\Http\Controllers;
 
 use App\Models\Biodata;
+use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Validation\Rule;
-use Illuminate\Contracts\View\View;
 use RuntimeException;
 
 class BiodataController extends Controller
